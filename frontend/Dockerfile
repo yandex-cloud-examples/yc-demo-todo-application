@@ -1,10 +1,10 @@
-ARG NODE_IMAGE=node:12.18.0
+ARG NODE_IMAGE=node:12.18.4
 ARG BASE_IMAGE="debian:bookworm-slim"
-ARG DISTROLESS_IMAGE="gcr.io/distroless/static-debian12"
+ARG DISTROLESS_IMAGE="gcr.io/distroless/static-debian13"
 
 FROM ${BASE_IMAGE} AS angie-build
 
-ENV ANGIE_VERSION=1.9.1
+ENV ANGIE_VERSION=1.12.6
 ENV SOURCE=https://git.angie.software/web-server/angie/archive/Angie-${ANGIE_VERSION}.tar.gz
 ENV PREFIX=/opt/angie
 ENV CONFIGURE_ARGS="--prefix=$PREFIX \
